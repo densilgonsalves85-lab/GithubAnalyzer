@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Custom premium modern theme */
+@theme {
+  --font-family-sans: 'Inter', -apple-system, system-ui, sans-serif;
+  --color-primary-500: #3b82f6;
+  --color-primary-600: #2563eb;
+  --color-github-dark: #0d1117;
+  --color-github-darker: #010409;
+  --color-github-border: #30363d;
+  --color-github-card: #161b22;
+  --color-github-text: #c9d1d9;
+  --color-github-muted: #8b949e;
+}
+
+body {
+  background-color: var(--color-github-dark);
+  color: var(--color-github-text);
+  font-family: var(--font-family-sans);
+}
